@@ -45,10 +45,13 @@ Each day ends with a short section on what a new analyst gets wrong that day.
 | [current-state.png](current-state.png), [future-state.png](future-state.png) | The two process maps as pictures |
 | [data/](data) | The three tables behind the dashboard: `changes.csv`, `incidents.csv`, `systems.csv` |
 | [Isla Velaluz Change Control Baseline.pbix](Isla%20Velaluz%20Change%20Control%20Baseline.pbix) | The Power BI report |
+| [Isla Velaluz Change Control Baseline.pdf](Isla%20Velaluz%20Change%20Control%20Baseline.pdf) | The dashboard as a PDF, for anyone without Power BI |
 
 ## The dashboard
 
 One page in Power BI: five baseline KPIs for 2023 to 2025, outage rate for tested against untested changes, the eight-year trend, incidents by root cause, and the untested share by team.
+
+No Power BI? Open the [PDF version](Isla%20Velaluz%20Change%20Control%20Baseline.pdf).
 
 The model is a small star schema: `changes` and `incidents` as fact tables, `systems` and a DAX date table as dimensions, and eleven DAX measures. Every card was checked against a SQL query in the Day 8 notebook before anything else was built.
 
