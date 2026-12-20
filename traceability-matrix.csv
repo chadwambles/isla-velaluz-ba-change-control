@@ -1,0 +1,24 @@
+requirement_id,requirement,source,pain_point,story,kpi,test_cases
+BR-1,Reduce outages caused by changes,CIO; Day 4 step 1,"P1, P2, P3","US-1, US-2, US-3, US-4, US-5","K1, K2, K3",TC-1.1 to TC-5.3
+BR-2,Urgent fixes still possible within hours,CIO and POS Manager; Day 1,P3,"US-3, US-4",K6,TC-3.1 to TC-4.4
+BR-3,Staff can see what changed when an outage starts,Service Desk Manager; Day 1,P6,"US-7, US-8",K4,TC-7.1 to TC-8.3
+BR-4,CIO can see whether the rule is working,CIO; Day 1,"P5, P7","US-9, US-10, US-11","K4, K5, K6, K7",TC-9.1 to TC-11.2
+FR-1,Planned change blocked without passing test evidence,P1; Day 4 step 2,P1,US-1,K1,"TC-1.1, TC-1.2, TC-1.3"
+FR-2,"Evidence is a test record, not a tick box",Day 1 open question 1,P1,US-1,K1,"TC-1.3, TC-1.4"
+FR-3,Weekly review shows test status,P2; Day 3,P2,US-2,K1,"TC-2.1, TC-2.2"
+FR-4,Emergency change takes an expedited smoke test,P3; Day 4 step 3,P3,US-3,"K1, K6","TC-3.1, TC-3.3"
+FR-5,Break glass with reason and named approver,BR-2,P3,US-4,K6,"TC-4.1, TC-4.2, TC-4.4"
+FR-6,Follow-up test by end of next working day,BR-1,P3,US-5,K7,"TC-5.1, TC-5.2, TC-5.3"
+FR-7,Venue owner notified before opening-hours deployment,Director of Food and Beverage; Day 1,P4,US-6,,"TC-6.1, TC-6.2, TC-6.3"
+FR-8,Change calendar of every deployment,P6; Day 3,P6,US-7,,"TC-7.1, TC-7.2, TC-7.3"
+FR-9,Incident lists changes in the previous 40 hours,P7; Day 2 check 6,P7,US-8,K4,"TC-8.1, TC-8.2, TC-8.3"
+FR-10,No unknown root cause without a review of recent changes,P7; Day 2 check 9,P7,US-9,K4,"TC-9.1, TC-9.2, TC-9.3"
+FR-11,Outcome held open for 40 hours,P5; Day 2 check 8,P5,US-10,K5,"TC-10.1, TC-10.2, TC-10.3, TC-10.4"
+NFR-1,Smoke-tested emergency deploys within 90 minutes of request,BR-2; Day 9 step 2,P3,US-3,K6,TC-3.2
+NFR-2,Calendar shows a deployment within 5 minutes,BR-3,P6,US-7,,TC-7.1
+NFR-3,"Exceptions kept and reportable by team, system, month",BR-4,P3,US-11,"K6, K7","TC-11.1, TC-11.2"
+NFR-4,Change and break-glass steps work at any hour,BR-2,P3,US-4,K6,TC-4.3
+DR-1,"Change record: test reference, tester, date, result",FR-2,P1,EN-1,K1,TC-E1.1
+DR-2,"Change record: break-glass flag, reason, approver, follow-up date","FR-5, FR-6",P3,EN-1,"K6, K7",TC-E1.1
+DR-3,"Outcome values: pending, successful, rolled back, caused incident",FR-11,P5,EN-1,K5,TC-E1.2
+DR-4,"Incident record: changes reviewed, reviewed by",FR-10,P7,EN-2,K4,TC-E2.1
